@@ -1,0 +1,301 @@
+account_id,customer_id,account_type,branch,balance,opening_date,account_status
+1001,53,Business,London,119712,2023-01-18,Active
+1002,83,Business,Delhi,771136,2024-01-23,Blocked
+1003,25,Current,London,282337,2021-09-11,Active
+1004,83,Business,Singapore,483593,2025-02-04,Blocked
+1005,8,Current,New York,573082,2024-12-04,Blocked
+1006,104,Savings,Delhi,839341,2022-02-05,Active
+1007,192,Savings,Mumbai,72743,2022-08-26,Inactive
+1008,27,Savings,Singapore,880154,2024-02-23,Active
+1009,195,Current,New York,28945,2023-02-06,Active
+1010,5,Savings,London,495307,2025-11-25,Active
+1011,192,Savings,Dubai,693283,2025-12-03,Active
+1012,108,Current,New York,865128,2026-02-27,Blocked
+1013,154,Savings,Singapore,517130,2025-04-19,Blocked
+1014,65,Business,London,943443,2021-10-22,Blocked
+1015,91,Savings,Singapore,235390,2025-03-05,Blocked
+1016,24,Savings,New York,352442,2023-07-26,Active
+1017,76,Savings,Mumbai,310256,2021-11-25,Blocked
+1018,103,Current,Mumbai,16304,2022-12-16,Blocked
+1019,172,Current,Delhi,442084,2022-02-12,Blocked
+1020,120,Business,Singapore,722491,2022-12-21,Active
+1021,136,Current,Singapore,328155,2025-09-11,Active
+1022,110,Current,Dubai,421542,2023-02-17,Blocked
+1023,116,Current,Delhi,761311,2026-04-09,Blocked
+1024,125,Business,Dubai,790852,2023-02-14,Inactive
+1025,24,Current,Mumbai,714829,2024-03-06,Blocked
+1026,171,Current,Mumbai,475247,2022-12-11,Inactive
+1027,184,Current,Dubai,246175,2021-08-14,Blocked
+1028,162,Current,Delhi,652732,2022-12-17,Inactive
+1029,163,Current,Delhi,993226,2023-09-23,Blocked
+1030,160,Savings,Dubai,515398,2024-12-12,Inactive
+1031,24,Current,Mumbai,278769,2023-08-08,Active
+1032,199,Business,Dubai,967055,2023-08-10,Active
+1033,145,Savings,Delhi,138977,2021-08-13,Inactive
+1034,124,Savings,Mumbai,912057,2025-12-07,Inactive
+1035,160,Current,Singapore,729871,2023-10-19,Blocked
+1036,81,Savings,London,312947,2024-07-02,Blocked
+1037,66,Savings,Dubai,618004,2022-04-27,Inactive
+1038,86,Savings,New York,782819,2025-06-09,Blocked
+1039,131,Business,London,193178,2023-08-16,Inactive
+1040,182,Current,Delhi,795654,2022-08-15,Active
+1041,128,Savings,Mumbai,692297,2025-09-27,Inactive
+1042,198,Current,New York,536728,2021-09-09,Inactive
+1043,149,Savings,Dubai,35215,2022-08-17,Inactive
+1044,200,Savings,Delhi,918347,2025-07-31,Inactive
+1045,52,Current,Dubai,918754,2026-03-26,Active
+1046,15,Savings,New York,116690,2023-12-19,Blocked
+1047,156,Current,Mumbai,249199,2024-10-21,Active
+1048,144,Current,Mumbai,840576,2024-01-12,Active
+1049,50,Business,London,324628,2022-01-14,Inactive
+1050,168,Current,Singapore,611485,2021-08-17,Blocked
+1051,67,Savings,London,602105,2023-03-11,Inactive
+1052,119,Savings,Dubai,690828,2022-09-01,Blocked
+1053,29,Business,Mumbai,48150,2025-01-22,Inactive
+1054,182,Business,Mumbai,702898,2021-12-31,Blocked
+1055,195,Savings,Delhi,175659,2023-11-28,Blocked
+1056,70,Savings,Singapore,669592,2024-05-20,Active
+1057,37,Current,Singapore,421559,2024-12-16,Active
+1058,77,Business,Singapore,130816,2023-08-29,Active
+1059,7,Savings,Delhi,209955,2023-10-03,Inactive
+1060,158,Savings,New York,843419,2025-02-02,Active
+1061,1,Current,Delhi,584722,2025-04-16,Blocked
+1062,6,Current,Mumbai,573212,2022-10-22,Blocked
+1063,78,Savings,Singapore,14283,2021-06-09,Active
+1064,200,Current,New York,989664,2021-06-10,Inactive
+1065,118,Business,Singapore,111246,2022-06-26,Inactive
+1066,65,Current,Dubai,868005,2024-10-18,Active
+1067,55,Current,New York,485280,2022-02-09,Blocked
+1068,83,Business,Singapore,673372,2022-01-04,Active
+1069,74,Business,New York,307316,2022-07-13,Active
+1070,186,Current,Dubai,621593,2024-03-26,Active
+1071,183,Savings,Delhi,794942,2024-03-31,Active
+1072,180,Current,Mumbai,582739,2023-08-24,Active
+1073,167,Savings,Mumbai,358284,2022-04-15,Inactive
+1074,185,Business,Delhi,869300,2022-07-26,Blocked
+1075,69,Current,Delhi,664983,2021-08-31,Active
+1076,75,Current,Dubai,852563,2022-05-21,Inactive
+1077,83,Current,New York,312244,2025-12-16,Active
+1078,111,Savings,Singapore,818646,2025-04-12,Inactive
+1079,146,Business,London,710058,2022-10-22,Blocked
+1080,192,Business,Dubai,819752,2022-03-31,Blocked
+1081,136,Savings,Dubai,541121,2024-08-30,Inactive
+1082,162,Savings,New York,948490,2025-08-05,Inactive
+1083,61,Current,Delhi,145595,2022-09-10,Active
+1084,2,Business,Delhi,374818,2024-08-28,Blocked
+1085,105,Savings,New York,175953,2024-10-22,Active
+1086,157,Current,New York,507145,2023-05-29,Active
+1087,10,Current,Singapore,678004,2022-01-01,Blocked
+1088,139,Savings,New York,98651,2024-07-14,Active
+1089,60,Current,Singapore,134850,2025-06-28,Blocked
+1090,16,Savings,New York,487937,2021-10-14,Active
+1091,82,Savings,London,890730,2024-04-28,Inactive
+1092,51,Savings,Mumbai,482321,2021-09-01,Inactive
+1093,156,Business,Dubai,222403,2022-12-31,Active
+1094,68,Current,London,352481,2021-06-05,Blocked
+1095,67,Business,London,170327,2022-12-11,Blocked
+1096,149,Current,London,31689,2025-11-24,Blocked
+1097,175,Current,New York,115277,2024-12-11,Inactive
+1098,120,Current,New York,455796,2022-10-07,Active
+1099,164,Savings,Delhi,855654,2024-06-27,Active
+1100,94,Savings,New York,601902,2025-07-29,Inactive
+1101,71,Business,Mumbai,869016,2021-08-03,Active
+1102,20,Current,Mumbai,836186,2026-01-17,Blocked
+1103,49,Savings,Mumbai,652796,2025-05-26,Active
+1104,52,Savings,Delhi,629066,2023-10-20,Blocked
+1105,40,Savings,Dubai,457342,2022-11-13,Inactive
+1106,49,Current,New York,503443,2022-04-02,Inactive
+1107,70,Business,New York,780617,2024-08-21,Inactive
+1108,56,Current,New York,73218,2026-02-18,Active
+1109,12,Business,London,35313,2021-12-26,Active
+1110,175,Savings,Mumbai,654693,2021-10-13,Inactive
+1111,84,Current,Delhi,49720,2023-12-08,Active
+1112,133,Savings,Delhi,771466,2022-01-08,Active
+1113,70,Savings,New York,418646,2024-07-30,Active
+1114,162,Savings,Singapore,285848,2024-10-17,Inactive
+1115,107,Savings,Singapore,185118,2024-03-08,Inactive
+1116,25,Current,Mumbai,172866,2023-12-17,Blocked
+1117,1,Current,Delhi,28547,2025-08-05,Blocked
+1118,13,Current,Singapore,557096,2025-06-04,Blocked
+1119,121,Business,London,341090,2021-12-09,Active
+1120,135,Savings,Singapore,5295,2023-08-27,Active
+1121,46,Business,New York,875851,2025-08-06,Inactive
+1122,50,Savings,New York,297956,2023-04-06,Inactive
+1123,154,Current,Dubai,874212,2024-06-01,Blocked
+1124,159,Current,New York,501965,2025-09-09,Blocked
+1125,51,Savings,Singapore,377924,2022-02-14,Active
+1126,156,Business,London,171189,2022-10-12,Active
+1127,77,Business,Delhi,310817,2025-02-20,Blocked
+1128,150,Business,Mumbai,514164,2024-11-02,Active
+1129,29,Savings,New York,86491,2023-11-01,Blocked
+1130,61,Business,London,190920,2023-03-24,Blocked
+1131,72,Current,Dubai,935202,2022-10-06,Active
+1132,53,Current,London,650742,2024-03-20,Blocked
+1133,159,Savings,Delhi,510122,2024-12-03,Active
+1134,34,Business,Delhi,143767,2021-08-14,Active
+1135,44,Savings,New York,968136,2023-12-06,Active
+1136,66,Business,New York,267681,2022-05-14,Active
+1137,168,Current,Singapore,970797,2024-01-11,Blocked
+1138,86,Savings,London,454138,2022-01-06,Active
+1139,66,Savings,Dubai,915733,2024-07-10,Inactive
+1140,129,Current,London,314952,2022-12-01,Active
+1141,2,Business,London,682525,2022-12-14,Inactive
+1142,138,Current,London,375730,2023-09-07,Blocked
+1143,61,Current,New York,80706,2023-10-29,Active
+1144,148,Savings,Singapore,702879,2021-12-28,Inactive
+1145,139,Business,London,509298,2023-09-23,Active
+1146,16,Business,Dubai,196031,2025-07-05,Blocked
+1147,142,Savings,Singapore,311221,2021-08-11,Inactive
+1148,118,Business,London,413204,2023-07-15,Blocked
+1149,130,Business,New York,352252,2022-06-27,Inactive
+1150,86,Business,Dubai,796652,2025-11-06,Inactive
+1151,98,Current,Singapore,721213,2023-07-11,Inactive
+1152,126,Savings,Singapore,103671,2021-09-05,Blocked
+1153,179,Business,Mumbai,498226,2022-08-21,Active
+1154,41,Business,London,975266,2022-06-17,Blocked
+1155,200,Current,Mumbai,390517,2021-07-29,Inactive
+1156,157,Business,Singapore,438149,2023-11-22,Inactive
+1157,31,Savings,Dubai,874877,2022-04-01,Inactive
+1158,71,Current,Mumbai,43577,2025-10-23,Inactive
+1159,28,Business,Dubai,391800,2021-08-18,Inactive
+1160,122,Business,Dubai,119311,2022-11-28,Blocked
+1161,84,Savings,Singapore,851810,2023-11-11,Active
+1162,53,Savings,Dubai,915567,2025-06-13,Active
+1163,150,Savings,New York,915539,2023-02-13,Blocked
+1164,163,Business,Singapore,683929,2023-07-12,Inactive
+1165,156,Business,Delhi,884450,2022-05-20,Blocked
+1166,21,Business,Delhi,231389,2023-08-24,Inactive
+1167,184,Business,Singapore,573589,2022-03-15,Active
+1168,46,Current,Mumbai,925174,2025-09-22,Active
+1169,179,Savings,Mumbai,280961,2025-07-06,Blocked
+1170,131,Savings,Dubai,631326,2022-11-12,Inactive
+1171,180,Current,Delhi,261996,2022-12-16,Inactive
+1172,95,Business,New York,237415,2023-12-08,Inactive
+1173,166,Business,Dubai,180407,2021-12-11,Active
+1174,40,Current,Delhi,862417,2022-06-14,Active
+1175,146,Current,Dubai,202028,2025-03-07,Active
+1176,180,Current,Delhi,41670,2023-10-17,Active
+1177,9,Business,Singapore,412257,2022-07-19,Inactive
+1178,105,Savings,New York,8587,2023-07-07,Blocked
+1179,53,Current,Delhi,411360,2026-04-20,Inactive
+1180,153,Current,Singapore,772751,2021-11-13,Active
+1181,132,Business,Mumbai,781038,2023-10-20,Inactive
+1182,156,Business,London,364118,2025-11-11,Inactive
+1183,160,Current,Singapore,844409,2025-08-28,Inactive
+1184,51,Business,London,6866,2022-08-11,Blocked
+1185,52,Current,Dubai,24540,2024-07-05,Inactive
+1186,28,Current,Delhi,298345,2021-07-17,Active
+1187,109,Savings,Mumbai,402585,2024-10-07,Inactive
+1188,16,Savings,Mumbai,995523,2024-02-01,Blocked
+1189,114,Current,London,946888,2024-12-10,Inactive
+1190,182,Current,Singapore,400667,2025-09-28,Blocked
+1191,130,Current,New York,222379,2022-05-07,Active
+1192,166,Current,London,556238,2025-10-18,Blocked
+1193,7,Current,Delhi,341114,2024-04-19,Blocked
+1194,89,Savings,London,496536,2024-03-10,Blocked
+1195,150,Current,Mumbai,5948,2023-10-31,Inactive
+1196,69,Business,Singapore,850729,2025-04-21,Inactive
+1197,108,Current,London,886146,2025-09-28,Blocked
+1198,122,Business,New York,749506,2023-09-04,Active
+1199,99,Business,Dubai,253684,2024-12-30,Active
+1200,33,Current,Delhi,60101,2024-06-09,Inactive
+1201,102,Current,New York,412470,2025-04-10,Inactive
+1202,163,Business,London,863991,2024-07-11,Blocked
+1203,59,Business,New York,991345,2025-11-03,Blocked
+1204,56,Savings,New York,914386,2021-05-28,Active
+1205,86,Current,Dubai,741548,2025-11-16,Blocked
+1206,72,Current,New York,130436,2022-11-08,Active
+1207,61,Savings,Delhi,11686,2025-08-16,Active
+1208,51,Savings,Delhi,181570,2022-11-21,Blocked
+1209,154,Business,Delhi,571992,2021-09-02,Active
+1210,169,Business,New York,785967,2021-06-14,Blocked
+1211,121,Current,London,866226,2025-12-25,Inactive
+1212,105,Business,Singapore,722640,2022-08-22,Active
+1213,82,Business,Singapore,328018,2024-08-17,Active
+1214,83,Current,New York,674124,2023-04-09,Blocked
+1215,140,Savings,Mumbai,432479,2026-04-16,Active
+1216,188,Business,Delhi,514739,2024-08-14,Inactive
+1217,149,Savings,Delhi,361268,2021-09-12,Active
+1218,32,Business,London,652382,2025-05-29,Inactive
+1219,23,Business,Mumbai,771355,2024-11-03,Inactive
+1220,108,Business,Mumbai,953400,2022-11-12,Blocked
+1221,108,Savings,Singapore,144162,2022-02-15,Blocked
+1222,67,Current,New York,574497,2025-04-25,Inactive
+1223,188,Business,New York,478434,2024-12-26,Active
+1224,65,Savings,Mumbai,528499,2021-12-13,Active
+1225,78,Business,Singapore,333171,2021-05-27,Blocked
+1226,42,Savings,Singapore,628975,2023-05-31,Active
+1227,27,Current,Mumbai,972830,2023-06-25,Active
+1228,33,Savings,New York,983523,2022-06-03,Blocked
+1229,1,Current,Dubai,777579,2021-07-13,Inactive
+1230,194,Current,London,835577,2022-12-27,Inactive
+1231,4,Business,London,831466,2023-07-14,Blocked
+1232,134,Savings,New York,646103,2021-06-20,Blocked
+1233,179,Business,Singapore,738342,2021-11-07,Active
+1234,28,Business,Mumbai,30193,2021-11-29,Active
+1235,79,Business,Dubai,851629,2026-02-04,Inactive
+1236,86,Current,Delhi,313189,2022-11-05,Active
+1237,115,Savings,Delhi,568847,2026-01-05,Blocked
+1238,46,Business,Singapore,201202,2025-10-26,Inactive
+1239,31,Current,Delhi,857765,2024-07-05,Blocked
+1240,97,Current,Dubai,65367,2025-11-24,Inactive
+1241,101,Current,Delhi,930782,2026-05-08,Inactive
+1242,194,Current,London,225033,2021-08-26,Blocked
+1243,149,Current,Mumbai,67073,2023-09-20,Blocked
+1244,31,Business,London,936814,2021-06-06,Active
+1245,78,Current,Dubai,544000,2022-06-16,Active
+1246,77,Current,Dubai,56900,2023-07-10,Inactive
+1247,143,Savings,New York,225851,2023-07-26,Active
+1248,131,Savings,Dubai,804555,2023-05-22,Inactive
+1249,37,Savings,New York,295084,2022-04-24,Active
+1250,103,Savings,Mumbai,549392,2023-11-09,Active
+1251,136,Savings,Mumbai,389614,2023-05-19,Blocked
+1252,177,Savings,Singapore,380025,2022-05-31,Active
+1253,171,Business,Delhi,975820,2022-11-11,Inactive
+1254,97,Business,New York,139938,2022-12-12,Active
+1255,12,Savings,Dubai,581259,2022-07-05,Active
+1256,9,Current,Singapore,384602,2022-10-02,Inactive
+1257,128,Business,New York,918861,2021-08-10,Inactive
+1258,111,Business,Singapore,962660,2023-08-06,Inactive
+1259,166,Business,Delhi,269242,2021-11-09,Active
+1260,108,Current,Mumbai,131325,2026-02-15,Inactive
+1261,109,Current,Delhi,411787,2021-12-04,Blocked
+1262,101,Business,Singapore,611608,2024-07-31,Blocked
+1263,195,Current,Singapore,268538,2023-02-13,Blocked
+1264,52,Current,Singapore,32608,2024-05-04,Blocked
+1265,146,Savings,Mumbai,466356,2024-12-24,Active
+1266,168,Business,Singapore,508589,2023-12-03,Blocked
+1267,198,Current,Singapore,716639,2023-07-25,Blocked
+1268,19,Business,New York,197879,2022-12-16,Active
+1269,29,Business,New York,513037,2021-08-30,Blocked
+1270,74,Savings,Delhi,230231,2025-04-23,Inactive
+1271,160,Savings,London,488468,2023-01-29,Active
+1272,62,Current,Delhi,323821,2025-10-31,Blocked
+1273,135,Savings,Singapore,789616,2022-09-04,Active
+1274,88,Savings,New York,392597,2024-09-28,Inactive
+1275,142,Savings,London,755518,2024-10-19,Active
+1276,63,Business,London,815542,2025-05-31,Active
+1277,111,Savings,Mumbai,187006,2024-05-11,Inactive
+1278,126,Savings,Dubai,580084,2022-07-17,Active
+1279,18,Current,Singapore,974250,2024-04-12,Blocked
+1280,20,Savings,Mumbai,481739,2025-01-03,Blocked
+1281,171,Savings,Dubai,391643,2021-07-20,Active
+1282,187,Savings,New York,571373,2025-03-19,Active
+1283,122,Savings,Singapore,623922,2024-04-05,Inactive
+1284,152,Business,Mumbai,419383,2024-11-19,Inactive
+1285,153,Current,Dubai,276106,2026-01-29,Inactive
+1286,102,Current,London,257396,2023-10-25,Active
+1287,51,Current,London,95083,2023-05-07,Blocked
+1288,134,Savings,Dubai,960850,2022-01-06,Active
+1289,27,Business,Delhi,839635,2022-06-11,Inactive
+1290,198,Business,Mumbai,761841,2024-04-23,Blocked
+1291,57,Current,London,521930,2022-09-30,Active
+1292,119,Business,New York,679120,2022-01-25,Active
+1293,61,Business,Singapore,593934,2024-05-09,Blocked
+1294,81,Business,London,692592,2021-09-14,Inactive
+1295,116,Current,Delhi,744495,2025-07-13,Inactive
+1296,142,Current,Delhi,668026,2022-07-08,Inactive
+1297,1,Business,Delhi,158197,2024-10-07,Blocked
+1298,70,Current,New York,815860,2023-04-28,Blocked
+1299,139,Current,Mumbai,507424,2024-11-19,Blocked
+1300,146,Business,Mumbai,831920,2022-08-02,Active
